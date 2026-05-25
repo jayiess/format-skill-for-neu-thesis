@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local experiment outputs and validation artifacts
+experiment_*/
+*_report.json
+*_report.md
+*.pdf
+~$*.docx
+
+# Historical manual backups kept locally, not part of the packaged skill.
+assets/archive/

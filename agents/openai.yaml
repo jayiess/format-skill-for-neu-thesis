@@ -1,0 +1,4 @@
+interface:
+  display_name: "NEU Thesis Format"
+  short_description: "Generate NEU thesis DOCX files from source content."
+  default_prompt: "Generate a new thesis DOCX from this source document according to the Northeastern University undergraduate thesis formatting rules."
